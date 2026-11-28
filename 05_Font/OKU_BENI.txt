@@ -1,0 +1,3 @@
+Logo yazısı: Rubik Bold (Rubik Project Authors), SIL Open Font License 1.1.
+Logo dosyalarında harfler eğriye çevrildi; logoyu kullanmak için fonta gerek yok.
+Başlık ve afiş için font: https://fonts.google.com/specimen/Rubik (ücretsiz, ticari kullanım serbest).

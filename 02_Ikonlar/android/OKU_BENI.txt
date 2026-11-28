@@ -1,0 +1,5 @@
+Android uyarlanabilir ikon (adaptive icon)
+- Arka plan katmani: duz renk #0F766E
+- On plan katmani: HK_android_on_plan.svg (Android Studio > Image Asset > Foreground: bu SVG)
+- Monokrom katman (Android 13 temali ikon): HK_android_monokrom.svg
+- Eski cihazlar / Play Store: ../png/HK_app_ikon_*.png ve HK_play_store_512.png
